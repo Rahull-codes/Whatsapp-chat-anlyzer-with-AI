@@ -12,5 +12,4 @@ imojify~=0.1.1
 dotenv~=0.9.9
 python-dotenv~=1.2.1
 protobuf~=5.29.4
-requests~=2.32.3
-groq~=1.1.2
+google-generativeai
